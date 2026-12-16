@@ -7,3 +7,9 @@ ATTO 2: "2024 BYD Atto 2" by Ddiaz Design, licensed under CC BY-NC-SA 4.0
 
 SEALION 6: "2022 BYD Song Plus EV" by Ddiaz Design, licensed under CC BY-NC-SA 4.0
   https://sketchfab.com/3d-models/2022-byd-song-plus-ev-dbc8a20d557042c5be32dd60bf470ae1
+
+ATTO 8: "2026 BYD SEALION 8" by GARAGISTA, licensed under CC BY 4.0 (changes: simplified, recoloured, rear model name removed)
+  https://sketchfab.com/3d-models/2026-byd-sealion-8-b218a46292464e34bf9ead9d8112a7a7
+
+DOLPHIN SURF: "2024 BYD Seagull" by Ddiaz Design, licensed under CC BY-NC-SA 4.0 (changes: simplified, recoloured)
+  https://sketchfab.com/3d-models/2024-byd-seagull-7ffd92188fcd43429545e5e0b12c416c
